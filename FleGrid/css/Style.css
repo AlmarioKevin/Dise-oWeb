@@ -1,0 +1,49 @@
+* {
+
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+#container {
+
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+
+}
+
+header {
+    background-color: rgb(89, 118, 224);
+    width: 20%;
+    height: 100vh;
+    
+}
+
+nav {
+    background-color: rgb(108, 142, 52);
+    width: 20%;
+    height: 100vh;
+
+}
+
+main {
+    background-color: rgb(192, 60, 106);
+    width: 20%;
+    height: 100vh;
+
+}
+
+aside {
+    background-color: rgb(181, 197, 79);
+    width: 20%;
+    height: 100vh;
+
+}
+
+footer {
+    background-color: rgb(76, 224, 194);
+    width: 20%;
+    height: 100vh;
+
+}

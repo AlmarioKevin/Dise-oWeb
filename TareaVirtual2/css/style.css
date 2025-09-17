@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+header {
+    background-color: #e0e6e2;
+    height: 90vh;
+    text-align: center;
+}
+
+.header .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.header .nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #333;
+    text-transform: uppercase;
+}
+
+.hero {
+    padding: 100px 0;
+    background-image: url('https://via.placeholder.com/1200x600?text=Hero+Image');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.hero h1 {
+    font-size: 4em;
+}
+
+.hero p {
+    font-size: 1.5em;
+}
+
+/* --- Latest Articles Section (GRID) --- */
+.latest-articles-section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.articles-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columnas de igual tamaño */
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.article-card {
+    background: #fff;
+    border-radius: 8px;
+    height: 70vh;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 10px;
+}
+
+.article-card img {
+    width: 100%;
+    height: auto;
+}
+
+.article-card h3 {
+    padding: 15px;
+}
+
+/* --- About Section (FLEXBOX) --- */
+.about-section {
+    display: flex; /* Usamos Flexbox para alinear la imagen y el texto */
+    align-items: center;
+    gap: 40px;
+    padding: 50px 20px;
+    background-color: #e0e6e2;
+}
+
+.about-image {
+    flex: 1; /* Ocupa un espacio flexible */
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.about-text {
+    flex: 1; /* Ocupa el espacio restante */
+}
+
+.about-text h2 {
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* --- Subscribe Section --- */
+.subscribe-section {
+    text-align: center;
+    padding: 50px 20px;
+    background: #e0e6e2;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.subscribe-form input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    min-width: 300px;
+}
+
+.subscribe-form button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+/* --- Footer (FLEXBOX) --- */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #333;
+    color: #fff;
+}
+
+.footer-social, .footer-nav {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social a, .footer-nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+/* --- Media Queries (para diseño móvil) --- */
+@media (max-width: 768px) {
+    .header .nav {
+        flex-direction: column; /* Cambiamos a columna en móviles */
+        gap: 10px;
+    }
+
+    .hero h1 {
+        font-size: 2.5em;
+    }
+
+    .articles-grid {
+        grid-template-columns: 1fr; /* Una sola columna en móviles */
+    }
+
+    .about-section {
+        flex-direction: column; /* Cambiamos a columna en móviles */
+        text-align: center;
+    }
+
+    .about-text {
+        order: 2; /* Cambiamos el orden para que el texto aparezca primero */
+    }
+    
+    .about-image {
+        order: 1; /* La imagen se pone encima del texto */
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .subscribe-form input, .subscribe-form button {
+        width: 100%;
+        margin: 5px 0;
+    }
+    
+    .footer {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-nav {
+        order: 1;
+    }
+    
+    .footer-social {
+        order: 2;
+    }
+}

@@ -1,0 +1,48 @@
+#container{
+    width: 100vw;
+    height: 100vh;
+    background-color: red;
+    display: grid;
+    grid-template-rows: 1fr 2fr 1fr;
+    grid-template-columns: 2fr 1fr;
+    grid-template-areas: 
+        " pepe pepe"
+        " nav main "
+        " footer footer ";
+}
+
+img{
+    grid-area: main;
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+}
+
+header{
+    grid-area: pepe;
+    background-color: rgb(229, 127, 130);
+}
+nav{
+    grid-area: nav;
+    background-color: rgb(93, 204, 167);
+}
+aside{
+    grid-area: aside;
+    background-color: rgb(165, 210, 94);
+}
+footer{
+    grid-area: footer;
+    background-color: rgb(220, 111, 211);
+}
+@media (max-width: 800px) {
+    #container{
+    
+    grid-template-rows: 1fr 2fr 1fr 1fr;
+    grid-template-columns: 2fr 2fr ;
+    grid-template-areas: 
+        "pepe pepe"
+        "nav main"
+        "aside aside"
+        "footer footer ";
+}
+}
